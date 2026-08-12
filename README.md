@@ -6,12 +6,12 @@
     Golang Backend Developer · Distributed Systems · Microservices
   </h3>
 
-  <p align="center">
+ <p align="center">
     <a href="mailto:nktwrky@gmail.com">
       <img src="https://img.shields.io/badge/Email-nktwrky%40gmail.com-333333?style=flat-square&logo=gmail" alt="Email"/>
     </a>
-    <a href="https://github.com/NikitaIkv">
-      <img src="https://img.shields.io/badge/GitHub-NikitaIkv-181717?style=flat-square&logo=github" alt="GitHub"/>
+    <a href="https://t.me/NikitaIkv">
+      <img src="https://img.shields.io/badge/Telegram-NikitaIkv-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
     </a>
   </p>
 
