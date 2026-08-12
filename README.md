@@ -1,5 +1,5 @@
 <h1 align="center">
-    Hi, I'm Nikita Isakov 👋
+    Привет, я Исаков Никита 👋
   </h1>
 
   <h3 align="center">
@@ -36,7 +36,7 @@
 
   ---
 
-  ## Tech stack
+  ## Стек
 
   ### Backend
 
@@ -108,6 +108,8 @@
       src="https://github-readme-stats.vercel.app/api?username=nikita-isak&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
       alt="Статистика GitHub"
     />
+  </p>
+  <p align="center">
     <img
       height="170"
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikita-isak&layout=compact&hide_border=true&theme=github_dark"
@@ -124,7 +126,7 @@
 
   ---
 
-  ## Contact
+  ## Контакты
 
   <p>
     <a href="mailto:nktwrky@gmail.com">Email</a>
