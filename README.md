@@ -17,7 +17,7 @@
 
   ---
 
-  ## About me
+  ## Обо мне
 
   Backend-разработчик на Go с опытом проектирования, разработки и поддержки высоконагруженных микросервисов.
 
@@ -66,21 +66,9 @@
     <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
   </p>
 
-  ### Engineering practices
-
-  - Microservices architecture
-  - Domain-Driven Design
-  - Event-driven systems
-  - Concurrency and worker pools
-  - Backpressure and graceful degradation
-  - Retry strategies and dead-letter queues
-  - Unit and integration testing
-  - CI/CD
-  - Code review and technical documentation
-
   ---
 
-  ## Featured project
+  ## Проекты
 
   ### Reviewer Assignment Service
 
@@ -94,36 +82,44 @@
 
   **Ключевые возможности:**
 
-  - автоматическое назначение ревьюеров;
-  - управление командами и активностью пользователей;
-  - переассайн ревьюеров;
-  - история изменений назначений;
-  - агрегированная статистика;
-  - REST API по OpenAPI-контракту;
-  - миграции PostgreSQL при запуске;
-  - graceful shutdown и конфигурируемые таймауты.
+  - автоматическое назначение ревьюеров
+  - управление командами и активностью пользователей
+  - переассайн ревьюеров
+  - история изменений назначений
+  - агрегированная статистика
+  - REST API по OpenAPI-контракту
+  - миграции PostgreSQL при запуске
+  - graceful shutdown и конфигурируемые таймауты
 
   ---
 
-  ## Education
+  ## Образование
 
-  - **МГТУ-МАСИ** — Информатика и вычислительная техника, 2022–2026
-  - **Школа 21 / École 42**, 2022–2025
-  - **МШП**, 2021–2022
+  - **МГТУ-МАСИ** - Прикладная информатика, 2022–2026
+  - **Школа 21 / Ecole 42**, 2022–2025
 
   ---
 
-  ## GitHub stats
+ ## Статистика GitHub
 
   <p align="center">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=NikitaIkv&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
-    alt="GitHub stats"/>
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikitaIkv&layout=compact&hide_border=true&theme=github_dark" alt="Top
-    languages"/>
+    <img
+      height="170"
+      src="https://github-readme-stats.vercel.app/api?username=nikita-isak&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
+      alt="Статистика GitHub"
+    />
+    <img
+      height="170"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikita-isak&layout=compact&hide_border=true&theme=github_dark"
+      alt="Популярные языки"
+    />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=NikitaIkv&hide_border=true&theme=github-dark-blue" alt="GitHub streak"/>
+    <img
+      src="https://streak-stats.demolab.com/?user=nikita-isak&hide_border=true&theme=github-dark-blue"
+      alt="Серия активности GitHub"
+    />
   </p>
 
   ---
@@ -136,6 +132,6 @@
     <a href="https://t.me/NikitaIsak">Telegram</a>
   </p>
 
-  <p align="center">
+  <p align="center"> 
     <i>Building reliable systems, one service at a time.</i>
   </p>
