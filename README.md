@@ -104,16 +104,21 @@
 
   <p align="center">
     <img
-      height="170"
-      src="https://github-readme-stats.vercel.app/api?username=nikita-isak&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikita-isak&theme=github_dark"
       alt="Статистика GitHub"
     />
   </p>
+
   <p align="center">
     <img
       height="170"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikita-isak&layout=compact&hide_border=true&theme=github_dark"
-      alt="Популярные языки"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikita-isak&theme=github_dark"
+      alt="Общая статистика"
+    />
+    <img
+      height="170"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikita-isak&theme=github_dark"
+      alt="Языки в репозиториях"
     />
   </p>
 
